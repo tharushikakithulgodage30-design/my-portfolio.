@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dilki Tharushika — Cybersecurity Portfolio</title>
+<meta name="description" content="Portfolio of Dilki Tharushika, Cybersecurity undergraduate at SLTC.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== BOOT OVERLAY ===== -->
+<div id="boot-overlay" aria-hidden="true">
+  <div class="boot-console">
+    <p class="boot-line" data-text="> initializing secure_profile.sh"></p>
+    <p class="boot-line" data-text="> loading identity: D. THARUSHIKA"></p>
+    <p class="boot-line" data-text="> verifying clearance level... OK"></p>
+    <p class="boot-line" data-text="> ACCESS GRANTED"></p>
+  </div>
+</div>
+
+<!-- ===== SIDE NAV ===== -->
+<nav class="sysnav" aria-label="Section navigation">
+  <div class="sysnav__brand">DT<span class="sysnav__cursor">_</span></div>
+  <ul class="sysnav__list">
+    <li><a href="#hero" data-mod="00"><span class="sysnav__idx">00</span>root</a></li>
+    <li><a href="#about" data-mod="01"><span class="sysnav__idx">01</span>who_i_am</a></li>
+    <li><a href="#education" data-mod="02"><span class="sysnav__idx">02</span>education</a></li>
+    <li><a href="#projects" data-mod="03"><span class="sysnav__idx">03</span>projects</a></li>
+    <li><a href="#achievements" data-mod="04"><span class="sysnav__idx">04</span>achievements</a></li>
+    <li><a href="#contact" data-mod="05"><span class="sysnav__idx">05</span>contact</a></li>
+  </ul>
+  <button class="sysnav__toggle" id="navToggle" aria-label="Toggle navigation">≡</button>
+</nav>
+
+<main>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero__grid">
+      <div class="hero__log">
+        <p class="log-line"><span class="log-time">[00:00:01]</span> session started — user: guest</p>
+        <p class="log-line"><span class="log-time">[00:00:02]</span> target acquired — <span class="hl">dilki_tharushika</span></p>
+        <p class="log-line"><span class="log-time">[00:00:03]</span> role: cybersecurity undergraduate</p>
+        <p class="log-line"><span class="log-time">[00:00:04]</span> status: <span class="status-ok">ACTIVE</span></p>
+      </div>
+
+      <div class="hero__main">
+        <p class="eyebrow">// portfolio access point</p>
+        <h1 class="hero__name">Dilki<br>Tharushika</h1>
+        <p class="hero__role">Cybersecurity Undergraduate <span class="dot">•</span> SLTC Research University</p>
+        <p class="hero__statement">
+          I study how systems break so I can help build ones that don't. Currently exploring network
+          defense, secure application design, and the small, unglamorous habits that make software hard
+          to compromise.
+        </p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="assets/Professional Modern CV Resume.pdf" class="btn btn--ghost" download>
+            <span class="btn__icon">↓</span> Download CV
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__photo">
+        <div class="photo-frame">
+          <!-- Replace src with your own professional photo -->
+          <img src="assets/profile-photo.jpg" alt="Portrait of Dilki Tharushika" id="profileImg">
+          <div class="photo-frame__scan"></div>
+          <div class="photo-frame__corner tl"></div>
+          <div class="photo-frame__corner tr"></div>
+          <div class="photo-frame__corner bl"></div>
+          <div class="photo-frame__corner br"></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-cue">scroll <span>↓</span></div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <p class="section__label"><span class="section__idx">01</span> who_i_am</p>
+    <h2 class="section__title">A short brief.</h2>
+    <div class="about__body">
+      <p>
+        I'm Dilki, an undergraduate reading Cybersecurity at SLTC Research University. My interest sits
+        at the intersection of offensive thinking and defensive engineering — I like understanding how an
+        attacker would approach a system, then using that understanding to design something more resilient.
+      </p>
+      <p>
+        Outside coursework, I spend time in labs experimenting with network traffic analysis, working
+        through CTF-style challenges, and building small tools that make security concepts easier to
+        learn. This site itself is one of those tools — hand-built with HTML, CSS and JavaScript, no
+        frameworks, so I understand exactly what's running on the page.
+      </p>
+    </div>
+    <ul class="tag-row">
+      <li>Network Security</li>
+      <li>Web App Security</li>
+      <li>Python</li>
+      <li>Linux</li>
+      <li>CTF Challenges</li>
+    </ul>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="section">
+    <p class="section__label"><span class="section__idx">02</span> education</p>
+    <h2 class="section__title">Academic record.</h2>
+
+    <div class="record">
+      <div class="record__marker">
+        <span class="record__dot"></span>
+      </div>
+      <div class="record__body">
+        <p class="record__time">2025 — Present</p>
+        <h3 class="record__title">BSc (Hons) in Cybersecurity</h3>
+        <p class="record__org">SLTC Research University</p>
+        <p class="record__desc">
+          Undergraduate coursework covering network security, secure software development, cryptography
+          fundamentals, digital forensics, and systems administration. <!-- Add GPA, modules, or highlights here --> 
+        </p>
+      </div>
+    </div>
+
+    <div class="record">
+      <div class="record__marker">
+        <span class="record__dot"></span>
+      </div>
+      <div class="record__body">
+        <p class="record__time">2019 - 2021</p>
+        <h3 class="record__title">G.C.E. Advanced Level</h3>
+        <p class="record__org"><!-- KL/Miriswaththa National School--> KL/Miriswaththa National School</p>
+        <p class="record__desc">
+          <!-- Physical Science -->
+          Physical Science stream.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section">
+    <p class="section__label"><span class="section__idx">03</span> projects</p>
+    <h2 class="section__title">Selected work.</h2>
+
+    <div class="projects__grid">
+      <article class="project-card">
+        <div class="project-card__head">
+          <span class="project-card__status">ongoing</span>
+          <span class="project-card__id"></span>
+        </div>
+        <h3>Network Intrusion Detection Toolkit</h3>
+        <p>
+          A lightweight packet-sniffing and anomaly-flagging tool built to learn how basic IDS systems
+          reason about suspicious traffic patterns.
+          <!-- Replace with your real project description -->
+        </p>
+        <div class="project-card__stack">
+          <span>Python</span><span>Scapy</span><span>Linux</span>
+        </div>
+        <div class="project-card__links">
+          <a href="#" target="_blank" rel="noopener"></a>
+          <a href="#" target="_blank" rel="noopener"></a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__head">
+          <span class="project-card__status">complete</span>
+          <span class="project-card__id"></span>
+        </div>
+        <h3>Library Management System</h3>
+        <p>
+          A Python-based Library Management System developed to manage books, member records, and borrowing/return transactions using SQLite database.
+          <!-- Replace with your real project description -->
+        </p>
+        <div class="project-card__stack">
+          <span>Python</span><span>Tkinter</span><span>SQLite</span>
+        </div>
+        <div class="project-card__links">
+          <a href="#" target="_blank" rel="noopener"></a>
+          <a href="#" target="_blank" rel="noopener"></a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__head">
+          <span class="project-card__status">complete</span>
+          <span class="project-card__id"></span>
+        </div>
+        <h3>Personal Portfolio Website</h3>
+        <p>
+          A hand-coded, dark-themed portfolio with a built-in assistant — no frameworks, so every line of
+          markup, style, and script is something I wrote and understand.
+        </p>
+        <div class="project-card__stack">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener"></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <section id="achievements" class="section">
+    <p class="section__label"><span class="section__idx">04</span> achievements</p>
+    <h2 class="section__title">Logged accomplishments.</h2>
+
+    <ul class="log-list">
+      <li>
+        <span class="log-list__tag">certificate</span>
+        <span class="log-list__text">Introduction to Cybersecurity; Issuer: Alison — <!-- issuing body --> Add issuer</span>
+        <span class="log-list__date"><!-- year --> 2026</span>
+      </li>
+      <li>
+        <span class="log-list__tag">Achievement</span>
+        <span class="log-list__text"><!-- e.g. Dean's List, hackathon placement --> Academic Achievement; Currently pursuing BSc (Hons) in Cyber Security at Sri Lanka Technology Campus (SLTC). </span>
+        <span class="log-list__date"><!-- year --> 2026</span>
+      </li>
+      <li>
+        <span class="log-list__tag">event</span>
+        <span class="log-list__text"><!-- e.g. CTF participation, conference --> Cyber Security Learning Sessions; Participated in cybersecurity lectures, practical sessions, and laboratory activities as part of the BSc (Hons) Cyber Security program.</span>
+        <span class="log-list__date"><!-- year --> 2026</span>
+      </li>
+    </ul>
+    <p class="hint-note"></p>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section section--contact">
+    <p class="section__label"><span class="section__idx">05</span> contact</p>
+    <h2 class="section__title">Open a channel.</h2>
+    <p class="contact__lede">
+      The fastest way to reach me is email. I'm also on GitHub and LinkedIn — links below.
+    </p>
+
+    <div class="contact__grid">
+      <a class="contact-card" href="mailto:tharushikakithulgodage30@gmail.com">
+        <span class="contact-card__label">email</span>
+        <span class="contact-card__value">tharushikakithulgodage30@gmail.com</span>
+      </a>
+      <a class="contact-card" href="https://github.com/tharushikakithulgodage30-design" target="_blank" rel="noopener">
+        <span class="contact-card__label">github</span>
+        <span class="contact-card__value">https://github.com/tharushikakithulgodage30-design</span>
+      </a>
+      <a class="contact-card" href="linkedin.com/in/dilki-tharushika-6a3b34414" target="_blank" rel="noopener">
+        <span class="contact-card__label">linkedin</span>
+        <span class="contact-card__value">linkedin.com/in/dilki-tharushika-6a3b34414</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p><span id="year"></span> </p>
+  </footer>
+
+</main>
+
+<!-- ===== AI CHATBOT WIDGET ===== -->
+<div id="chatbot" class="chatbot">
+  <button id="chatbotToggle" class="chatbot__toggle" aria-expanded="false" aria-controls="chatbotPanel">
+    <span class="chatbot__toggle-icon">⌘</span>
+    <span class="chatbot__toggle-label">Ask SecBot</span>
+  </button>
+
+  <div id="chatbotPanel" class="chatbot__panel" hidden>
+    <div class="chatbot__header">
+      <div>
+        <p class="chatbot__title">SecBot</p>
+        <p class="chatbot__subtitle"><span class="status-dot"></span> online — ask about Dilki</p>
+      </div>
+      <button id="chatbotClose" class="chatbot__close" aria-label="Close chat">✕</button>
+    </div>
+
+    <div id="chatbotMessages" class="chatbot__messages" role="log" aria-live="polite"></div>
+
+    <div class="chatbot__quick" id="chatbotQuick">
+      <button data-q="projects">Projects</button>
+      <button data-q="education">Education</button>
+      <button data-q="contact">Contact</button>
+      <button data-q="skills">Skills</button>
+    </div>
+
+    <form id="chatbotForm" class="chatbot__form">
+      <input id="chatbotInput" type="text" autocomplete="off" placeholder="Type a question…" aria-label="Type a message">
+      <button type="submit" aria-label="Send">→</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
